@@ -1,0 +1,17 @@
+sudo dnf install git -y
+git --version
+
+mkdir labTask
+cd labTask
+git init
+
+touch Note
+
+git add Note
+git commit -m "added by leena"
+
+git remote add origin https://github.com/LeenaNayel/labTask.git
+
+git branch -M main
+git push -u origin main
+
